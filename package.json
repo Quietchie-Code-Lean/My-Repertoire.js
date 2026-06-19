@@ -1,0 +1,20 @@
+{
+  "name": "00-my-repertoire",
+  "version": "1.0.0",
+  "description": "First Node/Express server to project I develop myself",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Leandro Funes",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
